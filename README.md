@@ -4,7 +4,7 @@
 
 | 分類 | 文章 |
 | --- | --- |
-| [Web](Web/) | [SQL Injection](Web/SQL-Injection/README.md) |
+| [Web](Web/) | [SQL Injection Lab](Web/SQL-Injection/README.md) · [SQL Injection 觀念筆記](Web/SQL-Injection/Notes.md) |
 | [Crypto](Crypto/) | |
 | [Reverse](Reverse/) | |
 | [Pwn](Pwn/) | |
